@@ -1,0 +1,15 @@
+diff --git a/app/Http/Controllers/ItemController.php b/app/Http/Controllers/ItemController.php
+index f8ee7594..c7c5b45b 100644
+--- a/app/Http/Controllers/ItemController.php
++++ b/app/Http/Controllers/ItemController.php
+@@ -166,6 +166,10 @@ class ItemController extends Controller
+         $trash = (bool)$request->input('trash');
+ 
+         $data['apps'] = Item::ofType('item')->orderBy('title', 'asc')->get();
++        $data['pinned'] = 0;
++        foreach ($data['apps'] as $app) {
++            $data['pinned'] += $app->parents()->where('pinned', true)->count();
++        }
+         $data['trash'] = Item::ofType('item')->onlyTrashed()->get();
+         if ($trash) {
+             return view('items.trash', $data);
