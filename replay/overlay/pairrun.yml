@@ -1,0 +1,23 @@
+# From `pairrun init --yes` (1.4.0). Changes by hand are marked (hand).
+version: 1
+
+app:
+  build: >-
+    composer install --no-interaction --no-progress
+    && ([ -f .env ] || cp .env.example .env)
+    && (grep -qE '^APP_KEY="?[^"[:space:]]' .env || (echo; echo APP_KEY=pairrun-test-key-only-not-secret) >> .env)
+    && sed -i 's/^return \[/&\n    App\\Providers\\TracingServiceProvider::class,/' bootstrap/providers.php
+    && npm ci && npm run dev
+  # (hand) build: the sed line registers the guide's tracing file, so findings get a line.
+  # (hand) build: `npm run dev`, as in the app's CI; `npm run prod` fails in the project itself.
+  start: cd public && APP_ENV=staging APP_DEBUG=false XDEBUG_MODE=off PHP_CLI_SERVER_WORKERS=8 php -S 127.0.0.1:$PORT ../vendor/laravel/framework/src/Illuminate/Foundation/resources/server.php
+  ready: /up
+  # (hand) seed: the app's own seeder makes settings and a user, no items to show.
+  seed: php artisan migrate --force && php artisan db:seed --force && php artisan db:seed --class=PairrunSeeder --force
+
+flows:
+  - perf/home.spec.ts
+  - perf/items.spec.ts
+  - perf/item.spec.ts
+
+blocking: on

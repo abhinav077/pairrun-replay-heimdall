@@ -1,0 +1,44 @@
+pr1645	1645	c49fb2b196ee9ca1451ce7ce953c052e0d57779d	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	Require the admin role and CSRF tokens on admin routes (2.8.8)
+pr1644	1644	a3f9fc40657091f2a030bd85975d55b5d1d45e41	c49fb2b196ee9ca1451ce7ce953c052e0d57779d	Bump version to 2.8.7
+pr1640	1640	ab9287b55bc7b1e509593f18c724744ebe0cef5c	a3f9fc40657091f2a030bd85975d55b5d1d45e41	Export with or without icons, and import zip backups
+pr1643	1643	934885bcf6498b890f82398f6f911fd86042a1da	ab9287b55bc7b1e509593f18c724744ebe0cef5c	Add import status lines as text, not HTML
+pr1638	1638	14ed9d9b276bb02586f49e3cd6ed3914a5d36119	934885bcf6498b890f82398f6f911fd86042a1da	Add breadcrumb navigation
+pr1637	1637	d8c5d4a5e7e17b24f0b0a7e9412f98d2430de52d	14ed9d9b276bb02586f49e3cd6ed3914a5d36119	Keep the side buttons and their tooltips above the tiles
+pr1642	1642	1d1f324bf552420e8aa05ea57762b10ffadd241b	d37571bc44d561f7f996c7dd73234cb7ac8e1065	Rate limit Basic-auth and form logins per user (2.8.6)
+pr1632	1632	a8540f0e2509007f2fe7e67cc8c818dc3d1b6f62	1d1f324bf552420e8aa05ea57762b10ffadd241b	Use Item::forRoles in the quick launcher endpoint
+pr1631	1631	96f1334c7230ca49ad8de8a93c511e1a6a233833	a8540f0e2509007f2fe7e67cc8c818dc3d1b6f62	Bump version to 2.8.5
+pr1629	1629	2dca0847b993c39288d8ab97a85fef2df46d1cae	96f1334c7230ca49ad8de8a93c511e1a6a233833	Update cross-spawn to fix an npm audit advisory
+aa01	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa02	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa03	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa04	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa05	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa06	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa07	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa08	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa09	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa10	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa11	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa12	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa13	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa14	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa15	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa16	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa17	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa18	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa19	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa20	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa21	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa22	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa23	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa24	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa25	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa26	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa27	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa28	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa29	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa30	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa31	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa32	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa33	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
+aa34	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
