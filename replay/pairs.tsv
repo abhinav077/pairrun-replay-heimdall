@@ -43,3 +43,4 @@ aa32	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc5
 aa33	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
 aa34	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	A/A: the newest merged commit against itself
 plant-n1	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	Plant: N+1 on the item list	n-plus-one.patch
+plant-slow	-	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	74e39b14e62d674f5667fcf3ab916cc55b6abeb0	Plant: slow-handler	slow-handler.patch

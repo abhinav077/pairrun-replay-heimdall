@@ -1,0 +1,12 @@
+diff --git a/app/Http/Controllers/ItemController.php b/app/Http/Controllers/ItemController.php
+index f8ee7594..e39aef7e 100644
+--- a/app/Http/Controllers/ItemController.php
++++ b/app/Http/Controllers/ItemController.php
+@@ -195,6 +195,7 @@ class ItemController extends Controller
+     {
+         // Get the item
+         $item = Item::find($id);
++        usleep(75_000); // the plant: 75 ms of extra work
+         if ($item->appid === null && $item->class !== null) { // old apps won't have an app id so set it
+             $app = Application::where('class', $item->class)->first();
+             if ($app) {
