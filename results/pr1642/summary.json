@@ -1,0 +1,17 @@
+{
+  "id": "pr1642",
+  "pr": "1642",
+  "base": "1d1f324bf552420e8aa05ea57762b10ffadd241b",
+  "merged": "d37571bc44d561f7f996c7dd73234cb7ac8e1065",
+  "b": "c9252d482b4435728b4b9150288af03dea1aa580",
+  "p": "f4af9921062fba0c37196de5c90f8693110d6e50",
+  "outcome": "inconclusive",
+  "exitCode": "2",
+  "mode": "full",
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "run": "51335256492",
+  "attempt": "1",
+  "finished": "2026-12-23T13:05:17Z",
+  "image": "20261214.36.1",
+  "minutes": 7.3
+}
